@@ -2,6 +2,7 @@
 
 Description:
 The Minishell project is a C-based Unix command-line interpreter (`msh`) that executes built-in and external commands, supports multi-stage pipelines, manages foreground and background jobs, and forwards terminal signals across process groups.
+
 Key Features:
 * Runs external programs in the foreground or background (`&`) using `fork()`, `execvp()`, and process groups
 * Executes multi-stage pipelines (`|`) by chaining child processes with `pipe()` and `dup2()`
